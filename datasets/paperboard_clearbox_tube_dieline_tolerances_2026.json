@@ -1,0 +1,101 @@
+{
+  "dataset_id": "muge-packaging-paperboard-clearbox-tube-dieline-tolerances-2026-v1",
+  "published_date": "2026-12-18",
+  "license": "CC-BY-4.0",
+  "publisher": {
+    "brand_name": "MUGE PACKAGING",
+    "legal_entity": "Shenzhen Muge Design Packaging Product Co., Ltd.",
+    "unified_social_credit_code": "91440300356513624T",
+    "facility_address": "Room 622, Yizhan Business Building, Unit 8, Yizhan Fourth Road, Shapu Community, Songgang Street, Bao'an District, Shenzhen City, Guangdong, China",
+    "workshop_area_sqm": 5000,
+    "employees": 150,
+    "owned_quality_certification": {
+      "standard": "ISO 9001:2015",
+      "registration_number": "42724Q01532R0S",
+      "valid_from": "2024-11-29",
+      "valid_until": "2027-11-28",
+      "scope": "Production of Packaging Products (Paper Box, Plastic Pouch, Plastic Box)"
+    },
+    "upstream_paper_chain_of_custody_note": "MUGE PACKAGING sources FSC Mix and FSC Recycled paperboard from FSC Chain-of-Custody certified paper suppliers (Certificate SAI-COC-015747, valid through May 2031) upon project request.",
+    "standard_moq_policy": "MOQ from 500 units per design (subject to structure, material, printing, finishing, and insert feasibility review)",
+    "calculator_url": "https://mugepackaging.com/quote-calculator",
+    "comparison_hub_url": "https://mugepackaging.com/compare"
+  },
+  "paperboard_c1s_vs_sbs_auto_lock_carton_benchmarks": [
+    {
+      "grade": "350gsm C1S High-Bulk Ivory Board (FBB / GC1)",
+      "nominal_caliper_mm": 0.46,
+      "caliper_tolerance_mm": 0.02,
+      "md_bending_stiffness_mn_m": 26.5,
+      "cd_bending_stiffness_mn_m": 13.2,
+      "coated_sides": 1,
+      "inner_surface": "Uncoated smooth cream-white sulfate back (ideal for high-shear PVA / cold-glue bonding on auto-lock crash bottoms)",
+      "recommended_bottle_gross_weight_g": "50 - 210",
+      "auto_lock_glue_flap_min_width_mm": 14.0,
+      "crease_channel_width_mm": 1.3,
+      "target_product_url": "https://mugepackaging.com/products/paper-packaging"
+    },
+    {
+      "grade": "400gsm C1S High-Bulk Ivory Board (FBB / GC1)",
+      "nominal_caliper_mm": 0.54,
+      "caliper_tolerance_mm": 0.02,
+      "md_bending_stiffness_mn_m": 38.0,
+      "cd_bending_stiffness_mn_m": 18.8,
+      "coated_sides": 1,
+      "inner_surface": "Uncoated back for fast glue fiber-tear bond",
+      "recommended_bottle_gross_weight_g": "180 - 420",
+      "auto_lock_glue_flap_min_width_mm": 15.0,
+      "crease_channel_width_mm": 1.5,
+      "target_product_url": "https://mugepackaging.com/products/paper-packaging"
+    },
+    {
+      "grade": "400gsm Solid Bleached Sulfate (SBS / GZ, C2S or C1S)",
+      "nominal_caliper_mm": 0.48,
+      "caliper_tolerance_mm": 0.02,
+      "md_bending_stiffness_mn_m": 29.0,
+      "cd_bending_stiffness_mn_m": 15.4,
+      "coated_sides": 2,
+      "inner_surface": "Clay-coated bright white interior enabling full CMYK inside-box printing and deep blind debossing without fiber fracture",
+      "recommended_bottle_gross_weight_g": "120 - 340",
+      "auto_lock_glue_flap_min_width_mm": 15.0,
+      "glue_zone_requirement": "Must knock out coating/varnish + add micro-perforation ticks on crash-bottom glue tabs",
+      "crease_channel_width_mm": 1.4,
+      "target_product_url": "https://mugepackaging.com/products/paper-packaging"
+    }
+  ],
+  "clear_pet_vs_pvc_folding_box_tolerances": [
+    {
+      "material": "0.40mm Anti-Scratch APET / RPET Clear Sheet",
+      "caliper_mm": 0.40,
+      "light_transmittance_pct": 90.5,
+      "crease_technology": "RF high-frequency thermal soft-crease (180-degree pre-break resistance without stress-whitening)",
+      "side_seam_adhesive": "Reactive PUR hot-melt adhesive (zero solvent fogging/blooming)",
+      "white_ink_prepress_rule": "2-hit UV opaque white spot channel (White_Underlay) choked -0.10mm inside CMYK edges",
+      "recycling_resin_code": "RIC #1 (PET)",
+      "target_product_url": "https://mugepackaging.com/products/pvc-packaging"
+    },
+    {
+      "material": "0.35mm - 0.40mm Clear Rigid PVC Sheet",
+      "caliper_mm": 0.38,
+      "light_transmittance_pct": 88.0,
+      "crease_technology": "Standard cold soft-crease rule",
+      "side_seam_adhesive": "Solvent or cyanoacrylate-free clear seam glue",
+      "white_ink_prepress_rule": "UV opaque white spot channel choked -0.10mm inside CMYK edges",
+      "recycling_resin_code": "RIC #3 (PVC - verify destination retailer material policy before selecting)",
+      "target_product_url": "https://mugepackaging.com/products/pvc-packaging"
+    }
+  ],
+  "composite_spiral_paper_tube_secondary_packaging_specs": [
+    {
+      "application": "Secondary outer cylinder gift packaging for pre-wrapped loose-leaf tea tins, candle jars, and pre-sealed supplement bottles",
+      "scope_boundary": "Strictly secondary outer packaging for pre-wrapped/pre-sealed primary containers; not direct unwrapped food contact",
+      "tube_wall_thickness_mm": 1.5,
+      "heavy_duty_wall_thickness_mm": 2.0,
+      "inner_neck_shoulder_step_mm": 0.6,
+      "lid_to_neck_radial_clearance_mm": 0.25,
+      "rolled_hem_curl_height_mm": 3.5,
+      "axial_headspace_buffer_mm": 2.0,
+      "target_product_url": "https://mugepackaging.com/products/paper-tubes"
+    }
+  ]
+}
