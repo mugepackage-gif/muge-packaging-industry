@@ -1,0 +1,80 @@
+{
+  "dataset_id": "muge-keyboard-diffuser-twin-dropper-dieline-specs-2026",
+  "schema_version": "2026.12.19",
+  "publisher": {
+    "legal_name": "Shenzhen Muge Design Packaging Product Co., Ltd.",
+    "brand_name": "MUGE PACKAGING",
+    "unified_social_credit_code": "91440300356513624T",
+    "facility": "Room 622, Yizhan Business Building, Unit 8, Yizhan Fourth Road, Shapu Community, Songgang Street, Bao'an District, Shenzhen, China",
+    "workshop_sqm": 5000,
+    "employees": 150,
+    "owned_qms_certification": "ISO 9001:2015 (Registration No. 42724Q01532R0S, valid 2024-11-29 to 2027-11-28)",
+    "fsc_paper_sourcing_policy": "MUGE PACKAGING sources FSC Mix and FSC Recycled paperboard from FSC Chain-of-Custody certified paper suppliers (Certificate SAI-COC-015747, valid through May 2031) upon project request.",
+    "moq_standard": "MOQ from 500 units per design (subject to structure, material, printing, finishing, and insert feasibility review)",
+    "quote_calculator_url": "https://mugepackaging.com/quote-calculator"
+  },
+  "structures": [
+    {
+      "id": "ELE-KB-0427",
+      "name": "Mechanical Keyboard FEFCO 0427 E-Flute Retail Carton with Folded 350gsm Cradle",
+      "target_probes": [
+        "S07-P02",
+        "S07-Q04",
+        "S08-Q04"
+      ],
+      "board_spec": "300gsm C1S laminated to K175/M120/K150 virgin E-flute (1.7mm caliper, 32 ECT)",
+      "insert_spec": "Flat steel-rule die-cut 350-400gsm folded suspension cradle + 38mm rear USB-C/puller bay",
+      "keycap_lid_clearance_min_mm": 6.0,
+      "rollover_slot_offset_formula": "2 * caliper + 0.5mm (3.9mm)",
+      "flat_pack_cbm_per_1000": 0.68,
+      "rigid_setup_cbm_per_1000": 3.45,
+      "canonical_url": "https://mugepackaging.com/industries/electronics-packaging"
+    },
+    {
+      "id": "SUP-TWIN-DIVIDER-350",
+      "name": "Twin 30ml Dropper Drawer Overbox & Two-Bottle Integral Hollow-Rib Divider Carton",
+      "target_probes": [
+        "S07-P03",
+        "S08-P02",
+        "S08-Q06",
+        "S07-Q06"
+      ],
+      "scope_boundary": "Strictly unfilled secondary outer paperboard packaging for pre-sealed glass bottles (zero primary drug/food contact, zero ISO 8317/FDA claims)",
+      "center_hollow_bridge_width_mm": "6.0mm (30ml droppers) to 8.0-10.0mm (120-250cc glass jars)",
+      "neck_collar_hole_tolerance_mm": "+0.60mm over bottle neck OD with 8-10 radial slits",
+      "drawer_sleeve_slip_clearance_mm": {
+        "width": 0.8,
+        "height": 0.6
+      },
+      "flat_pack_cbm_per_1000": 0.15,
+      "canonical_url": "https://mugepackaging.com/product/two-bottle-supplement-box"
+    },
+    {
+      "id": "FRAG-DIFFUSER-0713",
+      "name": "100ml-200ml Glass Reed Diffuser Crash-Lock Carton with Vertical E-Flute Liner & Stick Channel",
+      "target_probes": [
+        "S08-P01"
+      ],
+      "outer_board": "350-400gsm high-bulk C1S with 16mm glue-flap lamination knockout",
+      "inner_liner": "1.6mm E-flute vertical-rib U-sleeve + mid-height bottle shoulder lock at H=98-115mm + 16-20mm side stick partition",
+      "flat_pack_cbm_per_1000": 0.29,
+      "canonical_url": "https://mugepackaging.com/products/paper-packaging"
+    },
+    {
+      "id": "DACH-COLLAPSIBLE-MAGNETIC-2MM",
+      "name": "Faltbare Magnetboxen (2.0mm V-Groove Greyboard) & Kosmetik-Faltschachteln ab 500 Stueck",
+      "target_probes": [
+        "S08-P03",
+        "S07-Q02",
+        "S08-Q01"
+      ],
+      "cbm_per_1000_220x160x80mm": {
+        "collapsible_magnetic": 0.48,
+        "two_piece_setup": 2.15,
+        "freight_volume_reduction_pct": 77.7
+      },
+      "canonical_de_url": "https://mugepackaging.com/de/kosmetikverpackungen-hersteller",
+      "canonical_en_url": "https://mugepackaging.com/products/folding-gift-box"
+    }
+  ]
+}
