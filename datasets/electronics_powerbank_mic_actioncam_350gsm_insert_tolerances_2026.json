@@ -1,0 +1,68 @@
+{
+  "dataset_id": "muge-electronics-350gsm-insert-tolerances-2026-v1",
+  "published_at": "2026-12-21",
+  "publisher": {
+    "legal_name": "Shenzhen Muge Design Packaging Product Co., Ltd.",
+    "brand": "MUGE PACKAGING",
+    "unified_social_credit_code": "91440300356513624T",
+    "facility_address": "Room 622, Yizhan Business Building, Unit 8, Yizhan Fourth Road, Shapu Community, Songgang Street, Bao'an District, Shenzhen City, Guangdong, China",
+    "workshop_area_sqm": 5000,
+    "employees": 150,
+    "owned_certification": "ISO 9001:2015 (Registration No. 42724Q01532R0S, valid 2024-11-29 to 2027-11-28)",
+    "upstream_paper_sourcing": "FSC Mix and FSC Recycled paperboard sourced upon project request from FSC Chain-of-Custody certified paper suppliers (Certificate SAI-COC-015747)",
+    "moq_per_design": 500,
+    "canonical_url": "https://mugepackaging.com/industries/electronics-packaging",
+    "quote_calculator_url": "https://mugepackaging.com/quote-calculator"
+  },
+  "eu_ppwr_mono_material_insert_specs": [
+    {
+      "sku_class": "ELE-PowerBank-20000mAh",
+      "device_mass_g_range": [
+        220,
+        440
+      ],
+      "outer_box_structure": "2.0mm high-density greyboard 2-piece telescope rigid box + 157gsm anti-scuff matte C2S wrap",
+      "insert_material": "1.5mm E-flute corrugated (ECT >= 4.2 kN/m) laminated with 250gsm dyed matte liner (zero plastic blister)",
+      "pocket_radial_clearance_mm": 0.6,
+      "perimeter_air_buffer_rib_mm": 10.0,
+      "accessory_cable_well_width_mm": 22.0,
+      "flatbed_die_tooling_usd_band": [
+        110,
+        180
+      ],
+      "product_url": "https://mugepackaging.com/product/open-lid-base-rigid-box-for-electronics"
+    },
+    {
+      "sku_class": "ELE-DualWirelessMic-Kit",
+      "device_mass_g_range": [
+        140,
+        260
+      ],
+      "outer_box_structure": "2.0mm greyboard book-style magnetic or two-layer lift-off rigid box",
+      "insert_material": "Double-wall rollover folded 350gsm C1S/dyed uncoated paperboard stage + lower 2-cell accessory bay",
+      "pocket_radial_clearance_mm": 0.5,
+      "perimeter_air_buffer_rib_mm": 8.0,
+      "flatbed_die_tooling_usd_band": [
+        95,
+        160
+      ],
+      "product_url": "https://mugepackaging.com/product/two-layer-electronics-kit-box"
+    },
+    {
+      "sku_class": "ELE-ActionCamera-MountKit",
+      "device_mass_g_range": [
+        160,
+        380
+      ],
+      "outer_box_structure": "2.0mm greyboard compartment rigid box or 1.6mm E-flute litho-laminated retail box",
+      "insert_material": "Folded 400gsm C1S / 1.5mm E-flute dual-compartment suspension cradle with +3.0mm optical lens bezel relief",
+      "pocket_radial_clearance_mm": 0.6,
+      "perimeter_air_buffer_rib_mm": 10.0,
+      "flatbed_die_tooling_usd_band": [
+        110,
+        175
+      ],
+      "product_url": "https://mugepackaging.com/product/device-and-accessory-compartment-box"
+    }
+  ]
+}
