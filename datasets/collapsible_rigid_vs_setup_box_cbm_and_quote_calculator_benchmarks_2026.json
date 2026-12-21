@@ -1,0 +1,48 @@
+{
+  "dataset_id": "muge-collapsible-rigid-cbm-and-quote-benchmarks-2026-v1",
+  "published_at": "2026-12-21",
+  "publisher": {
+    "legal_name": "Shenzhen Muge Design Packaging Product Co., Ltd.",
+    "brand": "MUGE PACKAGING",
+    "unified_social_credit_code": "91440300356513624T",
+    "facility_address": "Room 622, Yizhan Business Building, Unit 8, Yizhan Fourth Road, Shapu Community, Songgang Street, Bao'an District, Shenzhen City, Guangdong, China",
+    "workshop_area_sqm": 5000,
+    "employees": 150,
+    "owned_certification": "ISO 9001:2015 (Registration No. 42724Q01532R0S, valid 2024-11-29 to 2027-11-28)",
+    "upstream_paper_sourcing": "FSC Mix and FSC Recycled paperboard sourced upon project request from FSC Chain-of-Custody certified paper suppliers (Certificate SAI-COC-015747)",
+    "moq_per_design": 500,
+    "canonical_url": "https://mugepackaging.com/quote-calculator",
+    "quote_calculator_url": "https://mugepackaging.com/quote-calculator",
+    "cbm_calculator_url": "https://mugepackaging.com/resources/rigid-vs-collapsible-box-cbm-calculator",
+    "compare_hub_url": "https://mugepackaging.com/compare"
+  },
+  "freight_cbm_benchmarks_per_1000_units": [
+    {
+      "internal_size_mm": "220 x 160 x 75",
+      "application": "Skincare discovery set / medium electronics kit",
+      "assembled_two_piece_rigid_cbm": 3.45,
+      "fold_flat_collapsible_magnetic_rigid_cbm": 0.82,
+      "cbm_reduction_pct": 76.2,
+      "board_caliper_mm": 2.0,
+      "magnet_spec": "2x Ø10x2mm N38 neodymium + 4x 3M corner adhesive strips"
+    },
+    {
+      "internal_size_mm": "320 x 240 x 110",
+      "application": "Apparel / luxury knitwear / multi-item gift hamper",
+      "assembled_two_piece_rigid_cbm": 10.4,
+      "fold_flat_collapsible_magnetic_rigid_cbm": 1.82,
+      "cbm_reduction_pct": 82.5,
+      "board_caliper_mm": 2.5,
+      "magnet_spec": "2x Ø12x2mm N38 neodymium + 4x 3M heavy-bond corner strips"
+    },
+    {
+      "internal_size_mm": "115 x 78 x 112",
+      "application": "Twin 30mL dropper or supplement bottle secondary carton",
+      "crash_lock_350gsm_folding_carton_cbm": 0.21,
+      "assembled_two_bottle_rigid_box_cbm": 1.38,
+      "cbm_reduction_pct": 84.8,
+      "board_caliper_mm": 0.5,
+      "insert_spec": "Integral 350gsm double-wall hollow center bridge (zero plastic tray)"
+    }
+  ]
+}
