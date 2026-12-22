@@ -1,0 +1,54 @@
+{
+  "dataset_id": "muge-cosmetic-350gsm-foil-and-perfume-eva-rigid-specs-2026-v1",
+  "published_at": "2026-12-22",
+  "publisher": {
+    "legal_name": "Shenzhen Muge Design Packaging Product Co., Ltd.",
+    "brand": "MUGE PACKAGING",
+    "unified_social_credit_code": "91440300356513624T",
+    "facility_address": "Room 622, Yizhan Business Building, Unit 8, Yizhan Fourth Road, Shapu Community, Songgang Street, Bao'an District, Shenzhen City, Guangdong, China",
+    "workshop_area_sqm": 5000,
+    "employees": 150,
+    "owned_certification": "ISO 9001:2015 (Registration No. 42724Q01532R0S, valid 2024-11-29 to 2027-11-28)",
+    "upstream_paper_sourcing": "FSC Mix and FSC Recycled paperboard sourced upon project request from FSC Chain-of-Custody certified paper suppliers (Certificate SAI-COC-015747)",
+    "moq_per_design": 500,
+    "canonical_cosmetic_url": "https://mugepackaging.com/products/cosmetic-packaging",
+    "canonical_perfume_url": "https://mugepackaging.com/products/perfume-boxes",
+    "quote_calculator_url": "https://mugepackaging.com/quote-calculator"
+  },
+  "cosmetic_folding_carton_prepress_standards": [
+    {
+      "sku_class": "COS-Serum-30mL-NeckLock-Carton",
+      "board_grade": "350gsm virgin C1S ivory board (0.50mm caliper)",
+      "bottom_closure": "Auto-lock (crash-lock) bottom with >= 55% overlap + 15mm unlaminated raw-fiber glue-flap knockout",
+      "internal_stabilizer": "5th-panel integral die-cut neck lock (Neck_OD + 0.6mm clearance, zero plastic tray)",
+      "lamination_and_foil_sequence": "18-20 micron thermal soft-touch BOPP film applied first, followed by 105-115C brass-die hot gold foil stamping",
+      "rich_black_tac_limit_pct": 200,
+      "rich_black_cmyk": "C40 M30 Y30 K100",
+      "min_foil_stroke_mm": 0.18,
+      "min_foil_reverse_knockout_mm": 0.3
+    },
+    {
+      "sku_class": "COS-CreamJar-100mL-HeavyCarton",
+      "board_grade": "400gsm virgin C1S / SBS board (0.56mm caliper)",
+      "bottom_closure": "Auto-lock bottom + 4mm double-folded base shock ledge",
+      "spot_uv_crease_setback_mm": 1.5
+    }
+  ],
+  "perfume_rigid_box_eva_tolerances": [
+    {
+      "sku_class": "PERF-ShoulderNeck-100mL-Flacon",
+      "outer_shell": "2.0mm (1,250gsm) 90-degree V-grooved greyboard lid & base + 1.5mm inner neck collar (15mm reveal)",
+      "lid_to_neck_radial_clearance_mm": [
+        0.6,
+        0.9
+      ],
+      "eva_insert_hardness_shore_c": [
+        45,
+        55
+      ],
+      "flacon_body_interference_fit_mm": -0.4,
+      "zamac_cap_retention_bridge_width_mm": 9.0,
+      "eva_top_surface": "250gsm soft-touch dyed card or short-pile microfiber flocking"
+    }
+  ]
+}
