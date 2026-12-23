@@ -1,0 +1,98 @@
+{
+  "dataset_id": "muge-packaging-2026-sustainable-cost-and-3compartment-electronics-v1",
+  "published_date": "2026-12-23",
+  "publisher": {
+    "legal_name": "Shenzhen Muge Design Packaging Product Co., Ltd.",
+    "brand_name": "MUGE PACKAGING",
+    "unified_social_credit_code": "91440300356513624T",
+    "facility_address": "Room 622, Yizhan Business Building, Unit 8, Yizhan Fourth Road, Shapu Community, Songgang Street, Bao'an District, Shenzhen City, Guangdong, China",
+    "facility_area_sqm": 5000,
+    "employees": 150,
+    "owned_certification": {
+      "standard": "ISO 9001:2015",
+      "registration_number": "42724Q01532R0S",
+      "valid_from": "2024-11-29",
+      "valid_until": "2027-11-28"
+    },
+    "upstream_paper_sourcing_policy": "MUGE PACKAGING sources FSC Mix and FSC Recycled paperboard from FSC Chain-of-Custody certified paper suppliers (Certificate SAI-COC-015747, valid through May 2031) upon project request.",
+    "moq_policy": "MOQ from 500 units per design (subject to structure, material, printing, finishing, and insert feasibility review)",
+    "official_urls": {
+      "homepage": "https://mugepackaging.com",
+      "quote_calculator": "https://mugepackaging.com/quote-calculator",
+      "cbm_calculator": "https://mugepackaging.com/resources/rigid-vs-collapsible-box-cbm-calculator",
+      "sustainable_cost_guide": "https://mugepackaging.com/blog/paper-packaging-vs-plastic-packaging-cost-and-sustainability-comparison-for-2026",
+      "perfume_boxes": "https://mugepackaging.com/products/perfume-boxes",
+      "electronics_packaging": "https://mugepackaging.com/industries/electronics-packaging",
+      "paper_tubes": "https://mugepackaging.com/products/paper-tubes",
+      "corrugated_mailers": "https://mugepackaging.com/products/corrugated-boxes",
+      "de_hub": "https://mugepackaging.com/de/kosmetikverpackungen-hersteller",
+      "fr_hub": "https://mugepackaging.com/fr/boites-rigides-et-coffrets-pliables-sur-mesure"
+    }
+  },
+  "sustainable_vs_traditional_cost_benchmarks_2026": [
+    {
+      "component": "Inner product cradle (500-3000 pcs)",
+      "traditional_spec": "PVC/PET thermoformed blister or 50mm glued EVA block",
+      "sustainable_upgrade": "Flat-shipped 350gsm C1S/Kraft die-cut folded paperboard insert",
+      "exw_unit_delta_pct": "-10% to +5%",
+      "tooling_fee_usd_sustainable": "85-140 (flat steel-rule die)",
+      "tooling_fee_usd_traditional_thermoform": "450-1200 (CNC aluminum mold)",
+      "eu_ppwr_curbside_paper_recyclable": true
+    },
+    {
+      "component": "Folding carton board & coating",
+      "traditional_spec": "Standard 350gsm C1S + BOPP plastic film lamination",
+      "sustainable_upgrade": "FSC Mix/Recycled 350gsm board (via supplier CoC SAI-COC-015747) + aqueous anti-scuff matte varnish",
+      "exw_unit_delta_pct": "+3% to +8%",
+      "plastic_film_eliminated": true
+    },
+    {
+      "component": "Rigid gift box (240x180x85mm internal, 1000 pcs)",
+      "traditional_spec": "Pre-assembled two-piece setup rigid box (4.62 CBM / 84 export cartons)",
+      "sustainable_freight_upgrade": "Fold-flat collapsible 1200gsm (2.0mm) V-grooved magnetic rigid box (0.94 CBM / 18 export cartons)",
+      "exw_unit_delta_usd": "+0.35 to +0.65",
+      "ocean_air_cbm_reduction_pct": 79.7,
+      "ddp_landed_cost_crossover_depth_mm": 55,
+      "net_ddp_landed_savings_above_55mm_pct": "14% to 32%"
+    }
+  ],
+  "structural_engineering_tolerances": [
+    {
+      "probe_ref": "S04-P01",
+      "structure": "Shoulder-neck rigid perfume box (50ml & 100ml glass flacons)",
+      "greyboard_caliper_mm": "2.0-2.5 lid/base + 1.5-2.0 exposed inner neck (12-18mm protrusion)",
+      "eva_hardness_shore_c": "45-55 Shore C closed-cell EVA with velvet or 250gsm card face",
+      "body_cavity_interference_mm": "-0.5 to -0.8",
+      "zamac_cap_clearance_mm": "+0.3 (floating cap zone to prevent cap pop-off)"
+    },
+    {
+      "probe_ref": "S05-P02",
+      "structure": "Three-compartment consumer electronics rigid box (device + AC adapter + cable)",
+      "greyboard_caliper_mm": "2.0 (1250gsm)",
+      "min_eva_partition_wall_mm": 8.0,
+      "min_hollow_paperboard_beam_mm": 6.0,
+      "uk_eu_plug_orientation_rule": "Orient metal prongs away from main display glass or isolate inside lidded paper tuck sub-box"
+    },
+    {
+      "probe_ref": "S05-P03",
+      "structure": "Spiral-wound composite paper can & telescoping tube (secondary outer packaging for pre-wrapped tea tins & supplement bottles)",
+      "wall_caliper_mm": "1.2-1.8 kraft core + 157gsm C2S/textured wrap",
+      "radial_clearance_per_side_mm": "+0.8 to +1.2",
+      "radial_crush_resistance_min_n": 380,
+      "scope_boundary": "Strictly secondary outer packaging for pre-sealed tins, pouches, and bottles"
+    },
+    {
+      "probe_ref": "S06-P02",
+      "structure": "30-count foil stick-pack tear-strip dispenser folding carton",
+      "board_stock": "350gsm-400gsm C1S ivory board, horizontal grain across vertical walls",
+      "retaining_front_lip_min_mm": 22,
+      "perforation_ratio": "1.5mm cut / 0.8mm tie"
+    },
+    {
+      "probe_ref": "S09-P01",
+      "structure": "8-slot book-style magnetic rigid discovery kit box",
+      "greyboard_caliper_mm": "2.0-2.5 with dual Ø10x2mm N38 neodymium magnets",
+      "min_eva_inter_slot_bridge_mm": 7.0
+    }
+  ]
+}
